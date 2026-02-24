@@ -1,0 +1,4 @@
+venv/
+vector_store/
+workflow.md
+**/__pycache__/
